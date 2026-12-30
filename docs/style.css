@@ -134,4 +134,4 @@ html { scroll-padding-top: 7rem; }
 /* La-Yesharim Tehillah: "Part 1" inside the author's guide to the scenes */
 .blk.subhead { margin: .9em 0 .2em; }
 .blk.subhead .en, .blk.subhead .he { font-weight: 600; }
-.he a.pg { margin-right: .7em; }
+.he a.pg { margin-right: 0; }   /* the label stands before the Hebrew words; the space on their side is margin-inline-start above */

@@ -20,6 +20,17 @@ class Builder(play.Builder):
     def fmt_en(self, text):
         return re.sub(r"\*([^*<>]+)\*", r"<i>\1</i>", super().fmt_en(text))
 
+    def part_page(self, num, *args, **kw):
+        n = super().part_page(num, *args, **kw)
+        if not kw.get("write", True):
+            return n
+        f = self.docs / f"part-{num:02d}.html"
+        t = f.read_text(encoding="utf-8")
+        # the scan label stands before the Hebrew words, as in the other readers (owner, 30-Dec-2026)
+        t = re.sub(r'(<p class="he"[^>]*>)((?:(?!</p>).)*?)(<a class="pg"[^>]*>[^<]*</a>)', r"\1\3 \2", t)
+        f.write_text(t, encoding="utf-8")
+        return n
+
     def index_page(self):
         super().index_page()
         f = self.docs / "index.html"
