@@ -52,7 +52,7 @@ INDEX_BODY = f"""<h2>The Hebrew text</h2>
 <li><b>Hebrew text</b> based on the working text of <i>Yesod Olam</i> by <a href="{PRESS}">Baal Shem Tov House Press</a>, version 2, 30 December 2026, CC BY-SA 4.0, with changes by Open Seforim.
 The press compared four witnesses word by word: the manuscripts of Washington (Library of Congress, <a href="{LOC}">Hebr. Ms 14</a>) and New York
 (<a href="{MS}">Columbia University, MS X893 Z1</a>), and the two prints of 1874, by <a href="{PRINT}">D. J. Maroni</a> (Livorno) and <a href="{BERLINER}">A. Berliner</a> (Berlin).</li>
-<li><b>Our changes.</b> We read Maroni's print a second time and settled the places where the two readings differed. In about sixty places we print another
+<li><b>Our changes.</b> We read Maroni's print a second time and settled the places where the two readings differed. In about seventy places we print another
 word than the press, for the meter, the rhyme or the sense (<a href="https://github.com/openseforim/yesod-olam/blob/main/data/changes-to-the-press-text.tsv">list</a>). The vowels are Maroni's; in the words that he prints
 in another way (about 200) they are ours. The punctuation is ours. In lines 1–160 most vowels and
 punctuation marks are those of J. Schirmann, <i>Mivḥar ha-shirah ha-ivrit be-Italyah</i> (Berlin: Schocken, 1934), from <a href="{BY}">Project Ben-Yehuda</a>. The names of God are written in full.</li>
@@ -82,7 +82,7 @@ In lines {lines((241, 272), (483, 536))} the half-lines rhyme too.</li>
 <p>We thank <a href="{PRESS}">Baal Shem Tov House Press</a> for the idea of working on this play, and for their working text of the whole of it. Their library has a free
 <a href="{LOC}">scan of the manuscript of Washington</a>.</p>"""
 WORK = {"schema": 1, "slug": SLUG, "order": 43, "kind": "translation", "title": "Moses Zacuto, *Yesod Olam*", "short_title": "*Yesod Olam*",
-        "title_he": TITLE_HE, "author": "Moses Zacuto (about 1625–1697)", "source_lang": "Hebrew", "status_label": "Complete · 11 parts",
+        "doi": "10.5281/zenodo.25788380", "title_he": TITLE_HE, "author": "Moses Zacuto (about 1625–1697)", "source_lang": "Hebrew", "status_label": "Complete · 11 parts",
         "start": "part-01.html", "start_label": "The broken idols",
         "summary": "The young Abraham breaks his father's idols: a Hebrew play in verse of the 17th century, with an English translation line by line.",
         "base_edition": {"label": "Livorno 1874 (scan); Hebrew text: Baal Shem Tov House Press (2026)", "scan_url": PRINT},
