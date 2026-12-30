@@ -21,7 +21,7 @@ PLAN = f"About {round(100 * DONE / ALL)}% of the work is done, counted in printe
 ABOUT = """Moses Zacuto (about 1625–1697), the kabbalist and poet of Amsterdam, Venice and Mantua, wrote <i>Yesod Olam</i> ("The Foundation of the World",
 after Proverbs 10:25), a play in Hebrew verse on the young Abraham. It is often called the first biblical drama in Hebrew. Its subject is the legend of the Midrash:
 Abraham breaks the idols of his father Terah, and is brought before King Nimrod and thrown into the fire. The play breaks off before its end."""
-BEFORE = """The story is from the Midrash, not from the Bible: the boy Abram smashes his father's idols and says that the largest idol did it. Zacuto makes of it a debate in verse,
+BEFORE = """The story comes from the Midrash (Genesis Rabbah 38:13): the boy Abram smashes his father's idols and says that the largest idol did it. Zacuto makes of it a debate in verse,
 in octaves, sonnets and long speeches on one rhyme. Many lines are built from words of the Bible; the gray brackets show from where. Abram has here the name that he
 bears in Genesis before God calls him Abraham."""
 INDEX_BODY = f"""<h2>The Hebrew text</h2>
