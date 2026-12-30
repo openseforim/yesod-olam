@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+
+# built, not committed
+docs/*.html
+docs/work.json
+reports/
