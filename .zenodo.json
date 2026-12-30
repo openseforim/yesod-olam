@@ -1,0 +1,40 @@
+{
+  "title": "Moses Zacuto, Yesod Olam: reading edition with English translation",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>The young Abraham breaks his father's idols: a Hebrew play in verse of the 17th century, with an English translation line by line.</p><p>Line-aligned Hebrew and English.</p><p>Language: Hebrew text with an English translation (ISO 639-3: heb, eng).</p><p>Read online: <a href=\"https://openseforim.org/yesod-olam/\">https://openseforim.org/yesod-olam/</a></p>",
+  "creators": [
+    {
+      "name": "Brand, Ezra"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Judaica",
+    "Hebrew",
+    "digital humanities",
+    "translation",
+    "digital edition",
+    "Moses Zacuto",
+    "Ramaz",
+    "Yesod Olam",
+    "Abraham",
+    "Nimrod",
+    "Hebrew drama",
+    "verse drama"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://openseforim.org/yesod-olam/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://books.google.com/books?id=fiHOSxSlxV8C",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ]
+}
