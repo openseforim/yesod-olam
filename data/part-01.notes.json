@@ -1,18 +1,94 @@
 {
- "1": {"he": "והמדברים בו הלא המה", "note": "The list of Maroni's print. The Columbia manuscript has a longer one: also Eliezer, the shepherds of Abraham and of Lot, Amraphel and his allies, Ishmael, Hagar, Isaac and Keturah. The play as it has come down to us breaks off before they appear."},
- "2": {"he": "כְּאֵבִי נֶצַח", "note": "After Jeremiah's words, \"Why is my pain endless?\" For \"my pain\" (*ke'evi*) a manuscript owned by D. J. Maroni, who printed the play in Livorno in 1874, has \"like an enemy\" (*ke-oyev*)."},
- "3": {"he": "אִשָּׁה כְּאַלְמָנָה וּמִתְאַבָּלֶת", "note": "Abram's story comes from the Midrash (Genesis Rabbah 38:13). There a woman brings a dish of fine flour, Abram breaks the idols with a club and puts it into the hand of the largest one, and then tells his father that the idols fought over who would eat first. The widow's grief, the honey and the flight behind the door are not in the Midrash."},
- "4": {"he": "תִּשְׁמַע וְהַשְׂכֵּל אֶל־שְׁתֵּי אָזְנֶיךָ", "note": "In the Midrash, Terah says, \"Do they know anything?\" and Abram answers, \"Will your ears not hear what your mouth is saying?\" (Genesis Rabbah 38:13)."},
- "5": {"he": "כֵּן תָּמְהוּ כֵּן נִבְהֲלוּ נֶחְפָּזוּ", "note": "The three lines are read here as one question, as Maroni explains them: you are a man of understanding, so why did your thoughts panic over broken wood?"},
- "6": {"he": "קַדְמוֹן מְצֻחְצָח צַח", "note": "The three words are the names of three hidden lights in the Kabbalah, above the ten *sefirot*: primordial light, brilliant light and pure light (*or kadmon, or metzuḥtzaḥ, or tzaḥ*; Pardes Rimmonim 11). Zacuto was a kabbalist."},
- "7": {"he": "אִשִּׁים וְחַשְׁמַלִּים וְאִישֵׁי־עָרֶץ", "note": "*Ishim* and *ḥashmalim* are two of the ten ranks of angels in Maimonides (Mishneh Torah, Foundations of the Torah 2:7). Maroni explains: the angels know that God is, not what he is."},
- "8": {"he": "הַתְּהוֹם הִצִּיעַ", "note": "The Columbia manuscript (X893 Z1) reads \"he moved the deep away\" (*hissia*), which is closer to Genesis 1:9, where the waters are gathered and the dry land appears."},
- "9": {"he": "לַעֲשׂוֹת בּוֹ מַעֲשֵׂה יוֹמָיִם", "note": "On the third day the Bible says \"it was good\" twice. The Midrash explains: once for the work of the waters, begun on the second day, and once for the work of the day itself (Genesis Rabbah 4:6)."},
- "10": {"he": "לְשַׂרְפֵי־שָׁעַר", "note": "In the Midrash, God takes counsel with the angels before he creates man (Genesis Rabbah 8:4). Maroni reports the view of Mordecai Mortara that \"the gate\" is the heavenly court; he himself reads *sa'ar*, \"terror\": the seraphim whom people fear."},
- "11": {"he": "בַּדֳכִי יָשׁוּחַ", "note": "So Maroni, from *dokhyam*, the pounding of the waves in Psalm 93:3: the idols go down as waves do after they rise. The words also recall Psalm 10:10, \"he is crushed, he sinks down\"."},
- "12": {"he": "בְּרֹב אוֹנֶךָ", "note": "So Maroni, who compares Jeremiah 4:14 and takes the \"falsehood\" as the idols. The same Hebrew word returns three lines below, where it means \"vigor\"."},
- "13": {"he": "אֶת־כָּל־אֱסָרֶיהָ אֲשֶׁר עָלֶיהָ", "note": "The words of the biblical law on the vows by which a woman binds her soul, and which her father or her husband can annul (Numbers 30). Abram speaks of idol worship as such a vow."},
- "14": {"he": "טָחֲנָה אִמְּךָ לְאַחֵר", "note": "Terah calls his son a bastard. In the Talmud, \"grinding\" is a word for sexual sin, with this verse of Job as the proof (Sotah 10a)."},
- "15": {"he": "כְּמוֹ גֶבֶר הֲרָרִי", "note": "Maroni explains: \"a fool\". The word is built on *har*, \"mountain\". In the Bible *harari* is a byname of one of David's warriors (2 Samuel 23:11), so that \"like a hero\" is also possible."},
- "16": {"he": "נְכֵה־רוּחַ וְחָרֵד עַל־דְּבָרִי", "note": "In Isaiah these are the words of God about the person he looks upon with favor. Terah says them of himself."}
+ "1": {
+  "he": "והמדברים בו הלא המה",
+  "note": "The list of Maroni's print. The Columbia manuscript has a longer one: also Eliezer, the shepherds of Abraham and of Lot, Amraphel and his allies, Ishmael, Hagar, Isaac and Keturah. The play as it has come down to us breaks off before they appear."
+ },
+ "2": {
+  "he": "כְּזָר",
+  "note": "The print of D. J. Maroni (Livorno 1874) has \"like an enemy\" (*ke-tzar*)."
+ },
+ "3": {
+  "he": "כְּאֵבִי נֶצַח",
+  "note": "After Jeremiah's words, \"Why is my pain endless?\" For \"my pain\" (*ke'evi*) Maroni's own manuscript has \"like an enemy\" (*ke-oyev*)."
+ },
+ "4": {
+  "he": "אִשָּׁה כְּאַלְמָנָה וּמִתְאַבָּלֶת",
+  "note": "Abram's story comes from the Midrash (Genesis Rabbah 38:13). There a woman brings a dish of fine flour, Abram breaks the idols with a club and puts it into the hand of the largest one, and then tells his father that the idols fought over who would eat first. The widow's grief, the honey and the flight behind the door are not in the Midrash."
+ },
+ "5": {
+  "he": "וּמִתְבַּהָלֶת",
+  "note": "Maroni's print has \"in mourning\" (*mit'abelet*), the word that Abram used of the woman at the start of his story."
+ },
+ "6": {
+  "he": "תִּשְׁמַע וְהַשְׂכֵּל אֶל־שְׁתֵּי אָזְנֶיךָ",
+  "note": "In the Midrash, Terah says, \"Do they know anything?\" and Abram answers, \"Will your ears not hear what your mouth is saying?\" (Genesis Rabbah 38:13)."
+ },
+ "7": {
+  "he": "וּמָה יוֹדֶךָ",
+  "note": "The sense of the verb is not certain. *Yodekha* is read here as in Isaiah 38:19, \"he shall thank you\": an image that a man has made cannot thank its maker. Maroni's own manuscript has *yonekha*, \"deceive you\"."
+ },
+ "8": {
+  "he": "כֵּן תָּמְהוּ כֵּן נִבְהֲלוּ נֶחְפָּזוּ",
+  "note": "The three lines are read here as one question, as Maroni explains them: you are a man of understanding, so why did your thoughts panic over broken wood?"
+ },
+ "9": {
+  "he": "קַדְמוֹן מְצֻחְצָח צַח",
+  "note": "The three words are the names of three hidden lights in the Kabbalah, above the ten *sefirot*: primordial light, brilliant light and pure light (*or kadmon, or metzuḥtzaḥ, or tzaḥ*; Pardes Rimmonim 11). Zacuto was a kabbalist. Maroni's print has \"is he\" in place of the third word, \"pure\"."
+ },
+ "10": {
+  "he": "כְּעֶצֶם טֹהַר",
+  "note": "Maroni's print has \"and the very essence of purity\". With \"like\" the words are nearer to their source, Exodus 24:10, \"like the very heavens for purity\"."
+ },
+ "11": {
+  "he": "אִישִׁים וְחַשְׁמַלִּים וְאִישֵׁי־עָרֶץ",
+  "note": "*Ishim* and *ḥashmalim* are two of the ten ranks of angels in Maimonides (Mishneh Torah, Foundations of the Torah 2:7). Maroni explains: the angels know that God is, not what he is."
+ },
+ "12": {
+  "he": "הַתְּהוֹם הִצִּיעַ",
+  "note": "The Columbia manuscript (X893 Z1) reads \"he moved the deep away\" (*hissia*), which is closer to Genesis 1:9, where the waters are gathered and the dry land appears."
+ },
+ "13": {
+  "he": "לַעֲשׂוֹת בּוֹ מַעֲשֵׂה יוֹמָיִם",
+  "note": "On the third day the Bible says \"it was good\" twice. The Midrash explains: once for the work of the waters, begun on the second day, and once for the work of the day itself (Genesis Rabbah 4:6)."
+ },
+ "14": {
+  "he": "לְשַׂרְפֵי־שָׁעַר",
+  "note": "In the Midrash, God takes counsel with the angels before he creates man (Genesis Rabbah 8:4). Maroni reports the view of Mordecai Mortara that \"the gate\" is the heavenly court; he himself reads *sa'ar*, \"terror\": the seraphim whom people fear."
+ },
+ "15": {
+  "he": "בְּתוֹךְ לִבִּי",
+  "note": "Maroni's print has \"you say in your heart\". He knew the reading of our text from a manuscript in Modena, and explains it so: \"as I thought in my heart\"."
+ },
+ "16": {
+  "he": "כַּדֳּכִי יָשׁוּחַ",
+  "note": "So Maroni, from *dokhyam*, the pounding of the waves in Psalm 93:3: the idols go down as waves do after they rise. The words also recall Psalm 10:10, \"he is crushed, he sinks down\"."
+ },
+ "17": {
+  "he": "בְּרֹב אוֹנֶךָ",
+  "note": "So Maroni, who compares Jeremiah 4:14 and takes the \"falsehood\" as the idols. The same Hebrew word returns three lines below, where it means \"vigor\"."
+ },
+ "18": {
+  "he": "אֶת־כָּל־אֱסָרֶיהָ אֲשֶׁר עָלֶיהָ",
+  "note": "The words of the biblical law on the vows by which a woman binds her soul, and which her father or her husband can annul (Numbers 30). Abram speaks of idol worship as such a vow."
+ },
+ "19": {
+  "he": "טָחֲנָה אִמְּךָ לְאַחֵר",
+  "note": "Terah calls his son a bastard. In the Talmud, \"grinding\" is a word for sexual sin, with this verse of Job as the proof (Sotah 10a)."
+ },
+ "20": {
+  "he": "אֱהִי",
+  "note": "The word is *ehi*, which looks like \"I will be\". Here it means \"where\", as it is often understood in Hosea 13:10, \"Where now is your king?\" Maroni's print has the common word for \"where\", *ayyeh*."
+ },
+ "21": {
+  "he": "כְּמוֹ גֶבֶר הֲרָרִי",
+  "note": "Maroni explains: \"a fool\". The word is built on *har*, \"mountain\". In the Bible *harari* is a byname of one of David's warriors (2 Samuel 23:11), so that \"like a hero\" is also possible."
+ },
+ "22": {
+  "he": "זְדוֹן לִבָּךְ",
+  "note": "Maroni's print has \"the uproar of your heart\" (*she'on*)."
+ },
+ "23": {
+  "he": "נְכֵה־רוּחַ וְחָרֵד עַל־דְּבָרִי",
+  "note": "In Isaiah these are the words of God about the person he looks upon with favor. Terah says them of himself."
+ }
 }

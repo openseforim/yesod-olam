@@ -1,0 +1,583 @@
+[
+ {
+  "from": 1,
+  "to": 8,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 9,
+  "to": 38,
+  "form": "lines on one rhyme",
+  "rhyme": "every second line ends in -alet",
+  "note": "30 lines"
+ },
+ {
+  "from": 39,
+  "to": 42,
+  "form": "lines on one rhyme",
+  "rhyme": "every second line ends in -alet",
+  "note": "Terah answers on Abram's rhyme"
+ },
+ {
+  "from": 43,
+  "to": 56,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 57,
+  "to": 70,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 71,
+  "to": 84,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 85,
+  "to": 98,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 99,
+  "to": 112,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 113,
+  "to": 144,
+  "form": "lines on one rhyme",
+  "rhyme": "every second line ends in -ri; the first line too",
+  "note": "32 lines"
+ },
+ {
+  "from": 145,
+  "to": 152,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 153,
+  "to": 160,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 161,
+  "to": 168,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 169,
+  "to": 176,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 177,
+  "to": 184,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "A -nai, B -di, C -ti"
+ },
+ {
+  "from": 185,
+  "to": 192,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "B: ka'as, yir'ash, ash: s and sh rhyme, as Italian Jews spoke them"
+ },
+ {
+  "from": 193,
+  "to": 200,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "divided among three servants and Nimrod"
+ },
+ {
+  "from": 201,
+  "to": 222,
+  "form": "lines on one rhyme",
+  "rhyme": "-akh in the even lines and in line 201",
+  "note": "the other odd lines do not rhyme; they have 12 syllables, the rhyming lines 10"
+ },
+ {
+  "from": 223,
+  "to": 230,
+  "form": "lines on one rhyme",
+  "rhyme": "-akh in the even lines",
+  "note": "goes on with the rhyme of Terah's speech"
+ },
+ {
+  "from": 231,
+  "to": 240,
+  "form": "lines on one rhyme",
+  "rhyme": "-akh in line 232, -ekha in lines 234, 236, 238, 240",
+  "note": "the same rhyme letter, with the longer vowels in the print"
+ },
+ {
+  "from": 241,
+  "to": 272,
+  "form": "lines on one rhyme, with inner rhymes",
+  "rhyme": "-iyah / -uyah in the even lines",
+  "note": "in each pair of lines the first three half-lines rhyme with each other, and the fourth has the rhyme of the whole speech"
+ },
+ {
+  "from": 273,
+  "to": 286,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDCDCD",
+  "note": "the last three lines on -zti / -shti"
+ },
+ {
+  "from": 287,
+  "to": 300,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDCDCD",
+  "note": "divided among the three officers"
+ },
+ {
+  "from": 301,
+  "to": 314,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDCDCD",
+  "note": "Abram has the eight lines, Terah the six; Maroni's Chapter 8 begins inside the sonnet"
+ },
+ {
+  "from": 315,
+  "to": 328,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 329,
+  "to": 342,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": "The B rhymes are -ekhel (330, 331) and -evel (334, 335); with the manuscripts' tevel, 335 rhymes exactly with 334. Inner rhymes in 329 (sar, yashar), 330 (mored, hared) and 334 (hevel, nevel)."
+ },
+ {
+  "from": 343,
+  "to": 356,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE EDC",
+  "note": ""
+ },
+ {
+  "from": 357,
+  "to": 370,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE EDC",
+  "note": ""
+ },
+ {
+  "from": 371,
+  "to": 384,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDD CCD",
+  "note": ""
+ },
+ {
+  "from": 385,
+  "to": 398,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDD CCD",
+  "note": "The sonnet needs line 385, which stands only in Maroni's print and his own manuscript."
+ },
+ {
+  "from": 399,
+  "to": 412,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 413,
+  "to": 426,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": "The word shav (413) rhymes with -av."
+ },
+ {
+  "from": 427,
+  "to": 440,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 441,
+  "to": 441,
+  "form": "sonnet, first line",
+  "rhyme": "A",
+  "note": "The sonnet is lines 441-454; it goes on in piece 04."
+ },
+ {
+  "from": 442,
+  "to": 454,
+  "form": "sonnet, from its second line",
+  "rhyme": "(A)BBA ABBA CDC DCD",
+  "note": "The first line, 441, is in piece 03."
+ },
+ {
+  "from": 455,
+  "to": 468,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 469,
+  "to": 482,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 483,
+  "to": 498,
+  "form": "lines on one rhyme, with inner rhymes",
+  "rhyme": "aa aX (X = -tah)",
+  "note": "Each line has two halves. The first three halves of a pair of lines rhyme with each other; the fourth ends on the one rhyme of the whole speech. In 497-498 the three halves are nekhoḥah, le-tivḥah, petuḥah."
+ },
+ {
+  "from": 499,
+  "to": 510,
+  "form": "lines on one rhyme, with inner rhymes",
+  "rhyme": "aa aX (X = -ḥim)",
+  "note": "Each line has two halves. The first three halves of a pair of lines rhyme with each other; the fourth ends on the one rhyme of the whole speech."
+ },
+ {
+  "from": 511,
+  "to": 536,
+  "form": "lines on one rhyme, with inner rhymes",
+  "rhyme": "aa aX (X = -rah)",
+  "note": "Each line has two halves. The first three halves of a pair of lines rhyme with each other; the fourth ends on the one rhyme of the whole speech."
+ },
+ {
+  "from": 537,
+  "to": 550,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": ""
+ },
+ {
+  "from": 551,
+  "to": 564,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": "The direction 'To Nimrod' stands between the octave and the sestet."
+ },
+ {
+  "from": 565,
+  "to": 578,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC DCD",
+  "note": "The direction for the officer stands between the octave and the sestet."
+ },
+ {
+  "from": 579,
+  "to": 592,
+  "form": "sonnet",
+  "rhyme": "ABBAABBACDECDE",
+  "note": "The D rhyme is made by a word cut in two: ואמ־/צא with כראם."
+ },
+ {
+  "from": 593,
+  "to": 606,
+  "form": "sonnet",
+  "rhyme": "ABBAABBACDECDE",
+  "note": "The last line is Aramaic; it rhymes with ואנקה."
+ },
+ {
+  "from": 607,
+  "to": 634,
+  "form": "short lines, every second line on one rhyme",
+  "rhyme": "xAxAxA…",
+  "note": "Rhyme -enu. The 1874 print sets two of these lines in one row. In three pairs (611–612, 615–616, 629–630) a word runs over from the first line into the second: מעשה, מערכת, מופתים."
+ },
+ {
+  "from": 635,
+  "to": 722,
+  "form": "lines on one rhyme, every second line, shared by all the speakers",
+  "rhyme": "xAxAxA…",
+  "note": "Rhyme -nu, nearly always -anu. The rhyme goes on in the next chapter (line 723 onward)."
+ },
+ {
+  "from": 723,
+  "to": 750,
+  "form": "lines on one rhyme",
+  "rhyme": "xAxA…",
+  "note": "Every second line ends in -anu; the odd lines do not rhyme."
+ },
+ {
+  "from": 751,
+  "to": 788,
+  "form": "line-for-line exchange on two rhymes",
+  "rhyme": "ABAB…",
+  "note": "First wise man -ekha, second wise man -enu (-menu); the lines of a pair mostly begin with the same word."
+ },
+ {
+  "from": 789,
+  "to": 802,
+  "form": "sonnet (14 lines)",
+  "rhyme": "ABBAABBAABBAAB",
+  "note": "Part 1 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 803,
+  "to": 816,
+  "form": "sonnet (14 lines)",
+  "rhyme": "BAABBAABBAABBA",
+  "note": "Part 2 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 817,
+  "to": 830,
+  "form": "sonnet (14 lines)",
+  "rhyme": "ABBAABBAABBAAB",
+  "note": "Part 3 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 831,
+  "to": 844,
+  "form": "sonnet (14 lines)",
+  "rhyme": "BAABBAABBAABBA",
+  "note": "Part 4 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 845,
+  "to": 858,
+  "form": "sonnet (14 lines)",
+  "rhyme": "ABBAABBAABBAAB",
+  "note": "Part 5 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 859,
+  "to": 872,
+  "form": "sonnet (14 lines)",
+  "rhyme": "BAABBAABBAABBA",
+  "note": "Part 6 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 873,
+  "to": 886,
+  "form": "sonnet (14 lines)",
+  "rhyme": "ABBAABBAABBAAB",
+  "note": "Part 7 of 7. The whole speech, 789-886, runs on without a break on two rhymes, A = -eret, B = -enu (-lenu)."
+ },
+ {
+  "from": 887,
+  "to": 998,
+  "form": "rhymed couplets",
+  "rhyme": "x AA BB CC …",
+  "note": "Line 887 has no partner; from 888 the lines rhyme in pairs (888–889, 890–891 …). The sense often ends in the middle of a pair: the turn to Nimrod falls between 914 and 915, and the turn to the wise men between 998 and 999, so that 998 rhymes with 999 in the next piece. Lines 910–911 both end in mirmah. Pairs on one word in two senses: 914–915 (shokek), 924–925 (nimrod), 932–933 (ruaḥ), 952–953 (deshen). Meter: each line is a short syllable and three long ones, twice (hamarnin)."
+ },
+ {
+  "from": 999,
+  "to": 1106,
+  "form": "couplets",
+  "rhyme": "A BB CC DD …",
+  "note": "Rhymed couplets run on from the piece before to the piece after: line 999 rhymes with 998, and line 1106 with 1107. The couplet 1052–1053 is divided between the words to the wise men and the words to Nimrod. Sibilants rhyme together (1002–1003 -sis/-shish, 1058–1059 -nus/-nush)."
+ },
+ {
+  "from": 1107,
+  "to": 1214,
+  "form": "couplets",
+  "rhyme": "A BB CC DD …",
+  "note": "Rhymed couplets run on from the piece before to the piece after: line 1107 rhymes with 1106, and line 1214 with 1215. The direction before 1195 divides the couplet 1194–1195. In 1180–1181 (hizhir), 1182–1183 (moreh) and 1212–1213 (tigzor) a word rhymes with itself in two senses. Sibilants rhyme together (1166–1167 -son/-shon). The rhyme of 1206–1207 (yihyeh/raveh) is in the vowel only."
+ },
+ {
+  "from": 1215,
+  "to": 1354,
+  "form": "couplets",
+  "rhyme": "AABBCC…",
+  "note": "The first line rhymes with the last line of the piece before (1214), and the last line with the first of the next (1355). Each change of speaker falls in the middle of a couplet: the new speaker completes the rhyme."
+ },
+ {
+  "from": 1355,
+  "to": 1482,
+  "form": "couplets",
+  "rhyme": "AABBCC …",
+  "note": "The run begins with the second line of a couplet: line 1355 rhymes with 1354, 1356 with 1357, and so on, also across a change of speaker. Each line has a short syllable and three long ones, twice. The last line, 1482, has no rhyme and closes the run."
+ },
+ {
+  "from": 1483,
+  "to": 1490,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "A = -me (yehemeh, yemei, teme): the sense runs over the line end at 1485 and 1487; B is loose (refesh, efes, nefesh)"
+ },
+ {
+  "from": 1491,
+  "to": 1498,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "A = -lo; the couplet is loose (na'emu, panemo)"
+ },
+ {
+  "from": 1499,
+  "to": 1506,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "the couplet rhymes ḥesed with ḥesed in two senses"
+ },
+ {
+  "from": 1507,
+  "to": 1514,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "morashav twice, in two senses"
+ },
+ {
+  "from": 1515,
+  "to": 1522,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1523,
+  "to": 1530,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1531,
+  "to": 1538,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1539,
+  "to": 1546,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "naḥal twice, in two senses (stream, inherited)"
+ },
+ {
+  "from": 1547,
+  "to": 1554,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1555,
+  "to": 1562,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1563,
+  "to": 1570,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": ""
+ },
+ {
+  "from": 1571,
+  "to": 1578,
+  "form": "octave",
+  "rhyme": "ABABABCC",
+  "note": "divided between Lot (2 lines), Abram (2) and Lot (4)"
+ },
+ {
+  "from": 1579,
+  "to": 1592,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 1593,
+  "to": 1606,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 1607,
+  "to": 1620,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 1621,
+  "to": 1634,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": "the rhyme yir'eh / yil'eh and the meter support Maroni's yil'eh in 1633"
+ },
+ {
+  "from": 1635,
+  "to": 1648,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": ""
+ },
+ {
+  "from": 1649,
+  "to": 1662,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": "the rhyme ho'el / El supports the press's El in 1662"
+ },
+ {
+  "from": 1663,
+  "to": 1676,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDE CDE",
+  "note": "shared by Sarai and Abram, who speaks 1669-1670"
+ },
+ {
+  "from": 1677,
+  "to": 1690,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC EDE",
+  "note": ""
+ },
+ {
+  "from": 1691,
+  "to": 1704,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC EDE",
+  "note": "line 1699 rhymes only with ke-met"
+ },
+ {
+  "from": 1705,
+  "to": 1718,
+  "form": "sonnet",
+  "rhyme": "ABBA ABBA CDC EDE",
+  "note": "A is the sound lot in four meanings; the last lines are spoken to Milcah and to Nahor"
+ },
+ {
+  "from": 1719,
+  "to": 1726,
+  "form": "octave of a sonnet",
+  "rhyme": "ABBA ABBA",
+  "note": "B is min / min and a'amin / a'amin, each pair one sound with two meanings; the sestet is missing: the play breaks off"
+ }
+]
