@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Brand
     given-names: Ezra
-abstract: "The young Abraham breaks his father's idols: a Hebrew play in verse of the 17th century, with an English translation line by line. Line-aligned Hebrew and English."
+abstract: "The young Abraham breaks his father's idols: a Hebrew play in verse of the 17th century, with an English translation line by line. Line-aligned Hebrew and English; the Hebrew text based on the working text of Baal Shem Tov House Press (CC BY-SA 4.0), with changes by Open Seforim."
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/yesod-olam/"
 repository-code: "https://github.com/openseforim/yesod-olam"
